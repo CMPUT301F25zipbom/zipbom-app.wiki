@@ -1,5 +1,4 @@
 # Entrant
-
 | **Responsibilities** | **Collaborators** |
 |------------------------|-------------------|
 | Join / leave event waiting list |Event|
@@ -36,9 +35,41 @@
 # Lottery System
 | **Responsibilities** | **Collaborators** |
 |------------------------|-------------------|
+| Randomly select entrants from the waiting list | Event |
+| Handle redraws correctly when an entrant cancels or declines | Waiting List|
+| Send notifications to entrants and organizers of the results | Notification| 
+| Log selections to keep track | Organizer |
+|| Database |
+|| Entrant |
 
+# QR Scanner
+| **Responsibilities** | **Collaborators** |
+|------------------------|-------------------|
+| Generate a unique QR code to link evenet details | Event |
+| Decode QR codes to get event details | Organizer |
+||Admin|
+||Lottery System|
 
+# Event
+| **Responsibilities** | **Collaborators** |
+|------------------------|-------------------|
+| Store event data like name, date, location, etc | Organizer|
+| Track status of the lottery | Waiting List|
+| Provide event details through QR codes | QR Scanner |
 
+# Database
+| **Responsibilities** | **Collaborators** |
+|------------------------|-------------------|
+| Handle all database operations | Event |
+| Store QR data and event info | Organizer |
+| | Admin |
+|| Notification |
+|| Entrant |
+|| Waiting List |
 
-
-
+# Admin
+| **Responsibilities** | **Collaborators** |
+|------------------------|-------------------|
+| Remove events, profiles, images, QR data, facilities | Event|
+| Browse and moderate all data | Database |
+| View logs and notifications | Notification|
