@@ -73,3 +73,11 @@
 | Remove events, profiles, images, QR data, facilities | Event|
 | Browse and moderate all data | Database |
 | View logs and notifications | Notification|
+
+# Waiting List
+| **Responsibilities** | **Collaborators** |
+|------------------------|-------------------|
+| Stores and manages list of entrants interested in an event |Event|
+| Handles adding and removing entrant operations | Entrant|
+||Lottery System|
+| | Database| 
