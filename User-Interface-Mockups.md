@@ -1,1 +1,1 @@
-Sigma Seven.
+[[text](url)](https://www.figma.com/design/MetJhAtqhlI5ApfpLzHSgA/CMPUT-301-Project-2?node-id=0-1&p=f&t=TLHHX3j92aaouCVX-0)
