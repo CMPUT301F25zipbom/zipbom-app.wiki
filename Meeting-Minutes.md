@@ -2,8 +2,20 @@ September 24: ~3:30 Introductions
 Everyone will fill out the google doc for project part 1.
 Tejwinder did the github creating(poorly) with help of everyone else
 3:50: Adjournment
+_____________________________________________________________________________________________________________________________________________
 
 October 1st: ~3:30 Discuss and decide on roles for Project part 2. 
 Berkay volunteered to do all the CRC cards. Tejwinder and Robert volunteered to do Mockup design and visuals. Punya volunteered to help with the mockup doing the Mockup description and submitting the mockup to the github. Deng and Dang Volunteered to do the User stories and the project board backlog.
+_____________________________________________________________________________________________________________________________________________
 
-October 15th: Berkay has started the CRC cards and estimates he will be done around the end of the week. Deng and Dang will start and finish the Project backlog later today and estimate being finished by the end of this friday. Tejwinder and Robert will start on the mockup once the backlog is finished. Punya with start on mockup descriptions once the mockup is done
+October 8th: No progress, will get started before next weeks meeting.
+_____________________________________________________________________________________________________________________________________________
+
+October 15th: Berkay has started the CRC cards and estimates he will be done around the end of the week. Deng and Dang will start and finish the Project backlog later today and estimate being finished by the end of this friday. Tejwinder and Robert will start on the mockup once the backlog is finished. Punya with start on mockup descriptions once the mockup is done.
+_____________________________________________________________________________________________________________________________________________
+
+October 22nd: Project Part 2 is done and submitted. We roughly decided to split up the work on the app in 3 main groups of 2. Each group will be work on either Entrant, organizer or admin section of the app and will discuss work distribution between themselves. Tejwinder and Robert will do the Organizer section, Berkay and Punya will do the Admin section, Dang and Deng will do the Entrant section.
+_____________________________________________________________________________________________________________________________________________
+
+October 29th: Tejwinder has set up the basic organizer UI. Robert will get the Firestore set up done by the end of the week. Berkay and Punya  will start work on the admin section over the weekend and Deng and Dang will start their work once firebase is set up.
+_____________________________________________________________________________________________________________________________________________
