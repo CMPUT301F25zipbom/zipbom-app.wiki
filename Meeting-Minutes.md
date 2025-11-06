@@ -21,3 +21,5 @@ October 29th: Tejwinder has set up the basic organizer UI. Robert will get the F
 _____________________________________________________________________________________________________________________________________________
 
 November 5th: We are done approximately half of what we need for part 3. Dang and Deng just merged their branch with main and there is a discrepancy in the way we've structured our sides of the code (Fragments being used in the organizer and Admin side while Activities are being used in the Entrant side.) We hope to fix this tonight and finish up the rest of the user stories before the due date.
+_____________________________________________________________________________________________________________________________________________
+
