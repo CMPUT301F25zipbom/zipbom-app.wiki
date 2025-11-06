@@ -6,4 +6,4 @@ Tejwinder: The Organizer section of the project, setting up the basic navigation
 
 Berkay and Punya: The Admin section of the project.
 
-Each "section" (Eg. Organizer section) covers the coding, user stories and UML section associated with it.
+Each "section" (Eg. Organizer section) covers the coding, user stories, testing and UML section associated with it.
