@@ -23,3 +23,5 @@ ________________________________________________________________________________
 November 5th: We are done approximately half of what we need for part 3. Dang and Deng just merged their branch with main and there is a discrepancy in the way we've structured our sides of the code (Fragments being used in the organizer and Admin side while Activities are being used in the Entrant side.) We hope to fix this tonight and finish up the rest of the user stories before the due date.
 _____________________________________________________________________________________________________________________________________________
 
+November 19: Start 5:33. Attendance: all present. Tejwinder and Dang will work on making the entrant class in the helper folder work with all users. Tejwinder: Finish photo functionality. Robert: Finish notifications. Punya and Berkay: Poster and database stuff. Complete unfinished user stories.
+_____________________________________________________________________________________________________________________________________________
