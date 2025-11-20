@@ -24,4 +24,5 @@ November 5th: We are done approximately half of what we need for part 3. Dang an
 _____________________________________________________________________________________________________________________________________________
 
 November 19: Start 5:33. Attendance: all present. Tejwinder and Dang will work on making the entrant class in the helper folder work with all users. Tejwinder: Finish photo functionality. Robert: Finish notifications. Punya and Berkay: Poster and database stuff. Complete unfinished user stories.
+Dang will work on getting the location for the entrant and Deng works on notifications
 _____________________________________________________________________________________________________________________________________________
