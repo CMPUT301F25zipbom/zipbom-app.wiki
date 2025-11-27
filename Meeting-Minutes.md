@@ -26,3 +26,6 @@ ________________________________________________________________________________
 November 19: Start 5:33. Attendance: all present. Tejwinder and Dang will work on making the entrant class in the helper folder work with all users. Tejwinder: Finish photo functionality. Robert: Finish notifications. Punya and Berkay: Poster and database stuff. Complete unfinished user stories.
 Dang will work on getting the location for the entrant and Deng works on notifications
 _____________________________________________________________________________________________________________________________________________
+
+November 26: Start 5:30. Attendance: Dang, Deng, Tejwinder, Robert, Punya. Tejwinder will finish the CSV format file(and geolocation heat map if it isn't optional). Robert will finish notifications. Deng will update the first screen, blocking notifications and guidelines stuff. Punya will do unit tests, UI tests, notification logs. Dang will finish the improvements on add event fragment and receiving notifications as well event history.
+_____________________________________________________________________________________________________________________________________________
