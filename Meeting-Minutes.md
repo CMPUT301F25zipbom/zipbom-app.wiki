@@ -29,3 +29,6 @@ ________________________________________________________________________________
 
 November 26: Start 5:30. Attendance: Dang, Deng, Tejwinder, Robert, Punya. Tejwinder will finish the CSV format file(and geolocation heat map if it isn't optional). Robert will finish notifications. Deng will update the first screen, blocking notifications and guidelines stuff. Punya will do unit tests, UI tests, notification logs. Dang will finish the improvements on add event fragment and receiving notifications as well event history.
 _____________________________________________________________________________________________________________________________________________
+
+November 30th: (Online) Start 2:30pm. Attendance: Deng, Tejwinder, Robert, Punya, Berkay. General discussion of what needs to be done. Robert will update uml and Deng will help link the classes in the UML. Berkay will finish the final Admin User story. Tejwinder will finish the final organizer user story. Punya will finish the tests. we will all update the project board.
+_____________________________________________________________________________________________________________________________________________
